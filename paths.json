@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en:/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en/:/en/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr/:/fr/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr:/fr",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es/:/es/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es:/es",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja/:/ja/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja:/ja",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de/:/de/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de:/de",
-    "/content/696f3e84bf795426d5d1d8e7/configuration:/.helix/config.json",
-    "/content/696f3e84bf795426d5d1d8e7/metadata:/metadata.json",
-    "/content/696f3e84bf795426d5d1d8e7/redirects:/redirects.json",
-    "/content/696f3e84bf795426d5d1d8e7/placeholders:/placeholders.json"
+    "/content/varawat/genstudio-enablement/language-masters/en:/",
+    "/content/varawat/genstudio-enablement/language-masters/en/:/en/",
+    "/content/varawat/genstudio-enablement/language-masters/fr/:/fr/",
+    "/content/varawat/genstudio-enablement/language-masters/fr:/fr",
+    "/content/varawat/genstudio-enablement/language-masters/es/:/es/",
+    "/content/varawat/genstudio-enablement/language-masters/es:/es",
+    "/content/varawat/genstudio-enablement/language-masters/ja/:/ja/",
+    "/content/varawat/genstudio-enablement/language-masters/ja:/ja",
+    "/content/varawat/genstudio-enablement/language-masters/de/:/de/",
+    "/content/varawat/genstudio-enablement/language-masters/de:/de",
+    "/content/varawat/genstudio-enablement/configuration:/.helix/config.json",
+    "/content/varawat/genstudio-enablement/metadata:/metadata.json",
+    "/content/varawat/genstudio-enablement/redirects:/redirects.json",
+    "/content/varawat/genstudio-enablement/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/696f3e84bf795426d5d1d8e7/",
-    "/content/dam/696f3e84bf795426d5d1d8e7/"
+    "/content/varawat/genstudio-enablement/",
+    "/content/dam/varawat/genstudio-enablement/"
   ]
 }
